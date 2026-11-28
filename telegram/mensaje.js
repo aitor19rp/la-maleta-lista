@@ -23,7 +23,9 @@ function construirMensaje(oferta, slug, base = BASE_WEB, canal = 'telegram') {
   const titulo = [oferta.emoji, `<b>${escaparHtml(oferta.destino)}</b>`].filter(Boolean).join(' ');
   const esHotel = oferta.tipo === 'hotel';
   const gancho = esHotel ? '🚨🏨 ¡CHOLLAZO! 🏨🚨' : '🚨✈️ ¡CHOLLAZO! ✈️🚨';
-  const lineas = [gancho, '', oferta.subtitulo ? `${titulo} — ${escaparHtml(oferta.subtitulo)}` : titulo, ''];
+  const lineas = [gancho, '', oferta.subtitulo ? `${titulo} — ${escaparHtml(oferta.subtitulo)}` : titulo];
+  if (oferta.badge) lineas.push(`🗓️ ${escaparHtml(oferta.badge)}`);
+  lineas.push('');
 
   // En vuelos, `salida` es la ciudad de origen y no se pone en el post; en hoteles es el nombre del hotel.
   let opciones = oferta.opciones || [];
