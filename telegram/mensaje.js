@@ -25,6 +25,9 @@ function construirMensaje(oferta, slug, base = BASE_WEB, canal = 'telegram') {
   const gancho = esHotel ? '🚨🏨 ¡CHOLLAZO! 🏨🚨' : '🚨✈️ ¡CHOLLAZO! ✈️🚨';
   const lineas = [gancho, '', oferta.subtitulo ? `${titulo} — ${escaparHtml(oferta.subtitulo)}` : titulo];
   if (oferta.badge) lineas.push(`🗓️ ${escaparHtml(oferta.badge)}`);
+  if ((oferta.etiquetas || []).length) {
+    lineas.push('', ...oferta.etiquetas.map((e) => `✅ ${escaparHtml(e)}`));
+  }
   lineas.push('');
 
   // En vuelos, `salida` es la ciudad de origen y no se pone en el post; en hoteles es el nombre del hotel.
