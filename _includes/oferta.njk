@@ -63,6 +63,13 @@ eleventyComputed:
     </ul>
     {% endif %}
 
+    {% if aviso %}
+    <div class="of-aviso" role="note">
+      <p>⚠️ {{ aviso }}</p>
+      {% if aviso_ancla %}<a href="{{ aviso_ancla }}" class="btn btn-borde">{{ aviso_boton or "Ver más" }}</a>{% endif %}
+    </div>
+    {% endif %}
+
 
     {% set mes_salida = mes or ((validas | first).fecha | mesSalida if validas.length else "") %}
     {% if mes_salida %}

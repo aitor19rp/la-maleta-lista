@@ -152,6 +152,9 @@ h2 {
 
 .of-cuerpo { padding: 20px 20px 8px; }
 .of-cuerpo h2 { margin: 32px 0 12px; font-size: 1.5rem; line-height: 1.15; }
+.of-aviso { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0; padding: 14px 16px; border: 1px solid #f0c75e; border-radius: 14px; background: #fdf3da; }
+.of-aviso p { margin: 0; flex: 1 1 220px; font-size: 15px; font-weight: 500; color: #6b4a06; }
+.of-aviso .btn { flex: none; padding: 8px 16px; min-height: 36px; font-size: 14px; }
 .of-publicado { margin: 0; font-size: 14px; font-weight: 500; color: var(--azul-vuelo); }
 .of-publicado .hace { font-weight: 600; color: var(--coral-oscuro); }
 

@@ -11,6 +11,9 @@ nombre_hotel: "Point A Hotel London - Canary Wharf"
 tipo: "vuelo"
 galeria: ["/img/londres-city.jpg", "/img/londres-bus-rojo.jpg", "/img/londres-metro.jpg"]
 etiquetas: ["Vuelo directo", "2 noches", "Desayuno incluido", "Valoración del hotel 8,5/10 (11k opiniones)"]
+aviso: "Para entrar en el Reino Unido necesitas la ETA, no solo el pasaporte."
+aviso_ancla: "#visado"
+aviso_boton: "Ver cómo sacarla"
 consejo_reserva: "El precio con desayuno incluido (66€/noche, 132€ las 2 noches con Stayforlong) es el que cuento aquí; sin desayuno baja a 62€/noche (124€ las 2 noches). El hotel está en Canary Wharf, a 7,1 km del centro de Londres, bien comunicado en metro. El vuelo y el hotel se reservan por separado. Otras salidas el 9-11 de enero, vuelo directo para los 2: Madrid 57€ (Ryanair, ida 6:55, vuelta 17:20 o 15:50), Barcelona 60€ (combinando Ryanair y easyJet, o ida y vuelta con Wizz Air UK) y Alicante 60€ (Ryanair)."
 opciones:
   - salida: "Madrid"
@@ -49,3 +52,5 @@ Desde Madrid sale más barato: 57 € el vuelo directo con Ryanair más 66 € p
 Si prefieres ahorrarte el desayuno, el precio del hotel baja a 62 €/noche (124 € las 2 noches).
 
 El vuelo y el hotel se reservan por separado.
+
+<span id="visado"></span>**Visado (ETA):** desde 2025, los ciudadanos españoles necesitan una ETA (autorización electrónica de viaje) para entrar en el Reino Unido como turistas; no es un visado, pero sin ella no te dejan embarcar. Cuesta 20 £ (unos 23 €), se pide solo en la web oficial (gov.uk) o en la app UK ETA, y conviene tramitarla con unos días de margen: suele llegar por email en 24 horas, pero puede tardar hasta 3 días laborables. Una vez aprobada, vale 2 años (o hasta que caduque el pasaporte) para entrar las veces que quieras, estancias de hasta 6 meses cada vez. Desconfía de webs que no sean gov.uk: cobran de más por el mismo trámite.
