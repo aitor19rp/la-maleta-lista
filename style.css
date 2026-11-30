@@ -664,10 +664,6 @@ html { scroll-behavior: smooth; }
 .badge-oferta-of { margin-bottom: 10px; }
 .ultimo .badge-oferta-ultimo { align-self: flex-start; padding: 3px 10px; border-radius: 8px; font-size: .78rem; margin-bottom: 4px; }
 
-.cta-youtube { margin: 14px 0 0; font-size: 15px; }
-.cta-youtube a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
-.of-video { margin: 0 0 12px; }
-.of-video a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Ventana emergente para unirse al canal de Telegram: aparece tras unos segundos, una vez cada 7 días */
 .popup-tg { position: fixed; inset: 0; z-index: 40; display: flex; align-items: flex-end; justify-content: center; padding: 12px; background: rgba(27, 36, 48, 0.55); animation: popup-tg-fondo 0.25s ease-out; }
