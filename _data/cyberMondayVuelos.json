@@ -1,0 +1,758 @@
+[
+  {
+    "iata": "MAD",
+    "nombre": "Madrid",
+    "vuelos": [
+      {
+        "destino": "Ibiza",
+        "fechas": "1-5 dic",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-ibz-1201&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FIBZ%2F20261201%2F20261205%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Mallorca",
+        "fechas": "1-6 dic",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-pmi-1201&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FPMI%2F20261201%2F20261206%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bristol",
+        "fechas": "11-14 dic",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-brs-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FBRS%2F20261211%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Lanzarote",
+        "fechas": "11-16 dic",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-ace-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FACE%2F20261211%2F20261216%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Turín",
+        "fechas": "12-15 dic",
+        "precio": 32,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-trn-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FTRN%2F20261212%2F20261215%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Oporto",
+        "fechas": "12-16 dic",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-opo-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FOPO%2F20261212%2F20261216%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Marrakech",
+        "fechas": "12-17 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-rak-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FRAK%2F20261212%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Pisa",
+        "fechas": "12-17 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-psa-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FPSA%2F20261212%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Palermo",
+        "fechas": "12-17 dic",
+        "precio": 41,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-pmo-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FPMO%2F20261212%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Malta",
+        "fechas": "14-17 dic",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-mla-1214&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FMLA%2F20261214%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Dakhla",
+        "fechas": "15-19 dic",
+        "precio": 29,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-vil-1215&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FVIL%2F20261215%2F20261219%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Dublín",
+        "fechas": "29 dic - 1 ene",
+        "precio": 45,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-dub-1229&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FDUB%2F20261229%2F20270101%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Milán",
+        "fechas": "13-18 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-mxp-0113&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FMXP%2F20270113%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bérgamo",
+        "fechas": "14-17 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-bgy-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FBGY%2F20270114%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Lisboa",
+        "fechas": "14-17 ene",
+        "precio": 43,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-lis-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FLIS%2F20270114%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Birmingham",
+        "fechas": "15-17 ene",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-bhx-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FBHX%2F20270115%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Shannon",
+        "fechas": "15-18 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-snn-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FSNN%2F20270115%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Roma",
+        "fechas": "16-20 ene",
+        "precio": 41,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-fco-0116&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FFCO%2F20270116%2F20270120%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Londres",
+        "fechas": "16-21 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-stn-0116&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FSTN%2F20270116%2F20270121%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Manchester",
+        "fechas": "25-29 ene",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-mad-man-0125&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FMAD%2FMAN%2F20270125%2F20270129%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      }
+    ]
+  },
+  {
+    "iata": "BCN",
+    "nombre": "Barcelona",
+    "vuelos": [
+      {
+        "destino": "Mallorca",
+        "fechas": "4-6 dic",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-pmi-1204&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FPMI%2F20261204%2F20261206%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Ibiza",
+        "fechas": "4-9 dic",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-ibz-1204&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FIBZ%2F20261204%2F20261209%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Turín",
+        "fechas": "10-15 dic",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-trn-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FTRN%2F20261210%2F20261215%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bratislava",
+        "fechas": "11-13 dic",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-bts-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FBTS%2F20261211%2F20261213%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bristol",
+        "fechas": "12-15 dic",
+        "precio": 35,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-brs-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FBRS%2F20261212%2F20261215%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bérgamo",
+        "fechas": "13-17 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-bgy-1213&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FBGY%2F20261213%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Trieste",
+        "fechas": "14-17 dic",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-trs-1214&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FTRS%2F20261214%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Venecia",
+        "fechas": "14-19 dic",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-vce-1214&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FVCE%2F20261214%2F20261219%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Milán",
+        "fechas": "17-20 dic",
+        "precio": 32,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-mxp-1217&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FMXP%2F20261217%2F20261220%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Roma",
+        "fechas": "9-11 ene",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-fco-0109&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FFCO%2F20270109%2F20270111%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Londres",
+        "fechas": "10-13 ene",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-stn-0110&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FSTN%2F20270110%2F20270113%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Sevilla",
+        "fechas": "11-15 ene",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-svq-0111&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FSVQ%2F20270111%2F20270115%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Nápoles",
+        "fechas": "13-15 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-nap-0113&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FNAP%2F20270113%2F20270115%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Lisboa",
+        "fechas": "13-18 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-lis-0113&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FLIS%2F20270113%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Reggio Calabria",
+        "fechas": "15-17 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-reg-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FREG%2F20270115%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bolonia",
+        "fechas": "15-18 ene",
+        "precio": 35,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-blq-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FBLQ%2F20270115%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Malta",
+        "fechas": "17-21 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-mla-0117&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FMLA%2F20270117%2F20270121%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Palermo",
+        "fechas": "21-25 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-pmo-0121&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FPMO%2F20270121%2F20270125%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Málaga",
+        "fechas": "23-25 ene",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-agp-0123&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FAGP%2F20270123%2F20270125%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Marrakech",
+        "fechas": "25-28 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-bcn-rak-0125&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FBCN%2FRAK%2F20270125%2F20270128%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      }
+    ]
+  },
+  {
+    "iata": "VLC",
+    "nombre": "Valencia",
+    "vuelos": [
+      {
+        "destino": "Ibiza",
+        "fechas": "6-10 dic",
+        "precio": 32,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-ibz-1206&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FIBZ%2F20261206%2F20261210%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Mallorca",
+        "fechas": "7-12 dic",
+        "precio": 29,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-pmi-1207&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FPMI%2F20261207%2F20261212%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Trieste",
+        "fechas": "10-12 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-trs-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FTRS%2F20261210%2F20261212%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Pescara",
+        "fechas": "11-14 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-psr-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FPSR%2F20261211%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bérgamo",
+        "fechas": "11-15 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-bgy-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FBGY%2F20261211%2F20261215%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Turín",
+        "fechas": "12-15 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-trn-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FTRN%2F20261212%2F20261215%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Catania",
+        "fechas": "12-16 dic",
+        "precio": 35,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-cta-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FCTA%2F20261212%2F20261216%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Gran Canaria",
+        "fechas": "12-17 dic",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-lpa-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FLPA%2F20261212%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Palermo",
+        "fechas": "12-17 dic",
+        "precio": 32,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-pmo-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FPMO%2F20261212%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Sevilla",
+        "fechas": "14-17 dic",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-svq-1214&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FSVQ%2F20261214%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Venecia",
+        "fechas": "15-17 dic",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-tsf-1215&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FTSF%2F20261215%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Milán",
+        "fechas": "17-20 dic",
+        "precio": 32,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-mxp-1217&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FMXP%2F20261217%2F20261220%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Pisa",
+        "fechas": "18-20 dic",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-psa-1218&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FPSA%2F20261218%2F20261220%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Málaga",
+        "fechas": "10-15 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-agp-0110&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FAGP%2F20270110%2F20270115%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Roma",
+        "fechas": "11-15 ene",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-fco-0111&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FFCO%2F20270111%2F20270115%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Oporto",
+        "fechas": "11-16 ene",
+        "precio": 35,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-opo-0111&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FOPO%2F20270111%2F20270116%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Lisboa",
+        "fechas": "14-16 ene",
+        "precio": 41,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-lis-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FLIS%2F20270114%2F20270116%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Marrakech",
+        "fechas": "16-21 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-rak-0116&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FRAK%2F20270116%2F20270121%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Toulouse",
+        "fechas": "17-22 ene",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-tls-0117&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FTLS%2F20270117%2F20270122%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Nápoles",
+        "fechas": "27-31 ene",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-vlc-nap-0127&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FVLC%2FNAP%2F20270127%2F20270131%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      }
+    ]
+  },
+  {
+    "iata": "SVQ",
+    "nombre": "Sevilla",
+    "vuelos": [
+      {
+        "destino": "Ibiza",
+        "fechas": "6-10 dic",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-ibz-1206&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FIBZ%2F20261206%2F20261210%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Birmingham",
+        "fechas": "11-13 dic",
+        "precio": 44,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-bhx-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FBHX%2F20261211%2F20261213%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bérgamo",
+        "fechas": "11-13 dic",
+        "precio": 44,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-bgy-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FBGY%2F20261211%2F20261213%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Mallorca",
+        "fechas": "11-16 dic",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-pmi-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FPMI%2F20261211%2F20261216%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Valencia",
+        "fechas": "13-18 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-vlc-0113&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FVLC%2F20270113%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Turín",
+        "fechas": "14-16 ene",
+        "precio": 42,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-trn-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FTRN%2F20270114%2F20270116%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Alicante",
+        "fechas": "14-17 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-alc-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FALC%2F20270114%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Catania",
+        "fechas": "14-17 ene",
+        "precio": 49,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-cta-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FCTA%2F20270114%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Milán",
+        "fechas": "15-17 ene",
+        "precio": 48,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-mxp-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FMXP%2F20270115%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Lisboa",
+        "fechas": "15-18 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-lis-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FLIS%2F20270115%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Barcelona",
+        "fechas": "15-18 ene",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-bcn-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FBCN%2F20270115%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Venecia (Treviso)",
+        "fechas": "15-20 ene",
+        "precio": 50,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-tsf-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FTSF%2F20270115%2F20270120%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Fuerteventura",
+        "fechas": "17-22 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-fue-0117&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FFUE%2F20270117%2F20270122%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Vitoria",
+        "fechas": "18-22 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-vit-0118&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FVIT%2F20270118%2F20270122%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Marrakech",
+        "fechas": "18-22 ene",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-rak-0118&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FRAK%2F20270118%2F20270122%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Venecia",
+        "fechas": "19-21 ene",
+        "precio": 43,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-vce-0119&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FVCE%2F20270119%2F20270121%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Manchester",
+        "fechas": "19-24 ene",
+        "precio": 45,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-man-0119&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FMAN%2F20270119%2F20270124%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Londres (Luton)",
+        "fechas": "23-25 ene",
+        "precio": 48,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-ltn-0123&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FLTN%2F20270123%2F20270125%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Lanzarote",
+        "fechas": "25-29 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-ace-0125&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FACE%2F20270125%2F20270129%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Oporto",
+        "fechas": "31 ene - 2 feb",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-svq-opo-0131&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FSVQ%2FOPO%2F20270131%2F20270202%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      }
+    ]
+  },
+  {
+    "iata": "AGP",
+    "nombre": "Málaga",
+    "vuelos": [
+      {
+        "destino": "Turín",
+        "fechas": "10-14 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-trn-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FTRN%2F20261210%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Trieste",
+        "fechas": "10-14 dic",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-trs-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FTRS%2F20261210%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bristol",
+        "fechas": "10-14 dic",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-brs-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FBRS%2F20261210%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bérgamo",
+        "fechas": "11-13 dic",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-bgy-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FBGY%2F20261211%2F20261213%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Mallorca",
+        "fechas": "11-14 dic",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-pmi-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FPMI%2F20261211%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Tánger",
+        "fechas": "14-19 dic",
+        "precio": 27,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-tng-1214&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FTNG%2F20261214%2F20261219%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Marrakech",
+        "fechas": "14-19 dic",
+        "precio": 32,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-rak-1214&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FRAK%2F20261214%2F20261219%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Birmingham",
+        "fechas": "30 dic - 1 ene",
+        "precio": 41,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-bhx-1230&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FBHX%2F20261230%2F20270101%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Valencia",
+        "fechas": "11-15 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-vlc-0111&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FVLC%2F20270111%2F20270115%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Lisboa",
+        "fechas": "11-16 ene",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-lis-0111&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FLIS%2F20270111%2F20270116%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Londres",
+        "fechas": "14-16 ene",
+        "precio": 41,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-stn-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FSTN%2F20270114%2F20270116%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Oporto",
+        "fechas": "14-18 ene",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-opo-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FOPO%2F20270114%2F20270118%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Rabat",
+        "fechas": "15-17 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-rba-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FRBA%2F20270115%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Newcastle",
+        "fechas": "19-23 ene",
+        "precio": 42,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-ncl-0119&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FNCL%2F20270119%2F20270123%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Belfast",
+        "fechas": "20-24 ene",
+        "precio": 42,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-bfs-0120&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FBFS%2F20270120%2F20270124%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Ibiza",
+        "fechas": "21-24 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-ibz-0121&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FIBZ%2F20270121%2F20270124%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Glasgow",
+        "fechas": "21-24 ene",
+        "precio": 42,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-gla-0121&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FGLA%2F20270121%2F20270124%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Barcelona",
+        "fechas": "25-30 ene",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-bcn-0125&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FBCN%2F20270125%2F20270130%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Milán",
+        "fechas": "4-6 feb",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-mxp-0204&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FMXP%2F20270204%2F20270206%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Manchester",
+        "fechas": "16-20 feb",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-agp-man-0216&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FAGP%2FMAN%2F20270216%2F20270220%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      }
+    ]
+  },
+  {
+    "iata": "ALC",
+    "nombre": "Alicante",
+    "vuelos": [
+      {
+        "destino": "Ibiza",
+        "fechas": "10-13 dic",
+        "precio": 32,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-ibz-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FIBZ%2F20261210%2F20261213%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bristol",
+        "fechas": "10-13 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-brs-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FBRS%2F20261210%2F20261213%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Bérgamo",
+        "fechas": "10-14 dic",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-bgy-1210&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FBGY%2F20261210%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Manchester",
+        "fechas": "11-13 dic",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-man-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FMAN%2F20261211%2F20261213%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Vitoria",
+        "fechas": "11-14 dic",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-vit-1211&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FVIT%2F20261211%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Catania",
+        "fechas": "12-14 dic",
+        "precio": 34,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-cta-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FCTA%2F20261212%2F20261214%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Birmingham",
+        "fechas": "12-16 dic",
+        "precio": 39,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-bhx-1212&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FBHX%2F20261212%2F20261216%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Venecia",
+        "fechas": "15-17 dic",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-vce-1215&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FVCE%2F20261215%2F20261217%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Glasgow-Prestwick",
+        "fechas": "18-22 dic",
+        "precio": 42,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-pik-1218&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FPIK%2F20261218%2F20261222%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Leeds",
+        "fechas": "28 dic - 1 ene",
+        "precio": 42,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-lba-1228&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FLBA%2F20261228%2F20270101%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Nottingham",
+        "fechas": "11-13 ene",
+        "precio": 41,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-ema-0111&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FEMA%2F20270111%2F20270113%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Liverpool",
+        "fechas": "14-16 ene",
+        "precio": 38,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-lpl-0114&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FLPL%2F20270114%2F20270116%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Marsella",
+        "fechas": "15-17 ene",
+        "precio": 37,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-mrs-0115&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FMRS%2F20270115%2F20270117%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Sevilla",
+        "fechas": "16-21 ene",
+        "precio": 30,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-svq-0116&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FSVQ%2F20270116%2F20270121%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Tetuán",
+        "fechas": "17-21 ene",
+        "precio": 31,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-ttu-0117&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FTTU%2F20270117%2F20270121%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Roma",
+        "fechas": "18-23 ene",
+        "precio": 42,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-fco-0118&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FFCO%2F20270118%2F20270123%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Milán",
+        "fechas": "20-24 ene",
+        "precio": 36,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-mxp-0120&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FMXP%2F20270120%2F20270124%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Oporto",
+        "fechas": "24-29 ene",
+        "precio": 41,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-opo-0124&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FOPO%2F20270124%2F20270129%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Newcastle",
+        "fechas": "29-31 ene",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-ncl-0129&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FNCL%2F20270129%2F20270131%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      },
+      {
+        "destino": "Marrakech",
+        "fechas": "7-12 feb",
+        "precio": 40,
+        "link": "https://skyscanner.pxf.io/c/5754733/1027991/13416?subId1=cm-alc-rak-0207&u=https%3A%2F%2Fwww.skyscanner.es%2Ftransporte%2Fvuelos%2FALC%2FRAK%2F20270207%2F20270212%2F%3Fadultsv2%3D1%26sortby%3Dcheapest%26stops%3D!oneStop%2C!twoPlusStops%23results&partnerpropertyid=6361569"
+      }
+    ]
+  }
+]

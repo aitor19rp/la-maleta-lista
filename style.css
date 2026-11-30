@@ -687,3 +687,28 @@ html { scroll-behavior: smooth; }
 @keyframes popup-tg-sube { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (min-width: 600px) { .popup-tg { align-items: center; } }
 @media (prefers-reduced-motion: reduce) { .popup-tg, .popup-tg-caja { animation: none; } }
+
+/* Banner destacado en la portada, para una página que no es una "oferta" (p. ej. el roundup de Cyber Monday) */
+.banner-destacado { display: flex; flex-direction: column; margin: 0 0 24px; border: 1px solid var(--linea); border-radius: 16px; overflow: hidden; background: var(--blanco); text-decoration: none; color: inherit; }
+.banner-destacado img { display: block; width: 100%; height: auto; }
+.banner-destacado-cuerpo { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; }
+.banner-destacado-etiqueta { align-self: flex-start; padding: 3px 10px; border-radius: 8px; background: var(--menta); color: var(--verde-profundo); font-size: 13px; font-weight: 600; }
+.banner-destacado-titulo { font-family: var(--font-titulares); font-weight: 600; color: var(--azul-vuelo); font-size: 1.1rem; line-height: 1.25; }
+.banner-destacado-sub { color: var(--suave); font-size: 14px; }
+@media (min-width: 560px) { .banner-destacado { flex-direction: row; } .banner-destacado img { width: 220px; flex: none; } }
+
+/* Página de recopilación de vuelos sueltos (p. ej. Cyber Monday Ryanair), con la misma cabecera que una oferta */
+.cm-indice { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 18px 0 8px; }
+.cm-indice a { padding: 6px 14px; border-radius: 999px; background: var(--menta); color: var(--verde-profundo); text-decoration: none; font-size: 14px; font-weight: 600; }
+.cm-indice a:hover { background: var(--verde-brujula); color: var(--blanco); }
+.cm-lista { list-style: none; margin: 0 0 28px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.cm-item { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "destino precio" "fechas boton"; align-items: center; gap: 4px 12px; padding: 12px 14px; border: 1px solid var(--linea); border-radius: 14px; background: var(--blanco); }
+.cm-destino { grid-area: destino; font-weight: 600; color: var(--azul-vuelo); }
+.cm-fechas { grid-area: fechas; font-size: 14px; color: var(--suave); }
+.cm-precio { grid-area: precio; font-weight: 700; color: var(--coral-oscuro); font-size: 17px; justify-self: end; }
+.cm-boton { grid-area: boton; justify-self: end; padding: 8px 16px; font-size: 14px; min-height: 36px; }
+.cm-fuente { max-width: 60ch; margin: 0 auto 32px; padding: 0 20px; font-size: 14px; color: var(--suave); }
+@media (min-width: 560px) {
+  .cm-item { grid-template-columns: 1.4fr 1fr auto auto; grid-template-areas: "destino fechas precio boton"; }
+  .cm-fechas { justify-self: start; }
+}

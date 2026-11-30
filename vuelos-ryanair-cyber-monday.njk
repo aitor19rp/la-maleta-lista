@@ -1,0 +1,51 @@
+---
+layout: layout.njk
+title: "Vuelos Ryanair Cyber Monday: chollos por ciudad de salida | La Maleta Lista"
+descripcion: "Vuelos sueltos de Ryanair en oferta de Cyber Monday, por ciudad de salida: Madrid, Barcelona, Valencia, Sevilla, Málaga y Alicante."
+imagen_cabecera: "/img/cyber-monday-ryanair.webp"
+bodyClass: pagina-oferta
+---
+<article class="of cm-pagina">
+  <header class="of-portada">
+    {% imagen "/img/cyber-monday-ryanair.webp", "Cyber Monday: vuelos de Ryanair en oferta", "(min-width: 720px) 720px, 100vw", [640, 1280], true %}
+    <a href="/" class="of-btn-icono of-volver" aria-label="Volver al inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </a>
+    <a href="/" class="of-logo"><img src="/logo/horizontal-blanco.png" alt="La Maleta Lista, inicio" width="131" height="26"></a>
+    <div class="of-titulo">
+      <span class="badge-oferta badge-oferta-of">Vuelos sueltos</span>
+      <h1>Cyber Monday de Ryanair</h1>
+      <p>Chollos por ciudad de salida, desde 27€</p>
+    </div>
+  </header>
+
+  <div class="of-cuerpo cm-cuerpo">
+    <p class="of-publicado">Visto el 30 de noviembre de 2026</p>
+
+    <p class="guia-intro">Vuelos sueltos de Ryanair (sin hotel) en oferta de Cyber Monday, agrupados por ciudad de salida: Madrid, Barcelona, Valencia, Sevilla, Málaga y Alicante. Precio por pasajero, ida y vuelta, para 1 adulto. Son plazas limitadas de una promoción puntual: el precio puede subir o agotarse en cualquier momento, así que confírmalo en Skyscanner antes de decidirte.</p>
+
+    <nav class="cm-indice" aria-label="Ciudades de salida">
+      {% for ciudad in cyberMondayVuelos %}
+      <a href="#{{ ciudad.iata | lower }}">{{ ciudad.nombre }}</a>
+      {% endfor %}
+    </nav>
+
+    {% for ciudad in cyberMondayVuelos %}
+    <h2 id="{{ ciudad.iata | lower }}">Desde {{ ciudad.nombre }} ({{ ciudad.iata }})</h2>
+    <ul class="cm-lista">
+      {% for v in ciudad.vuelos %}
+      <li class="cm-item">
+        <span class="cm-destino">{{ v.destino }}</span>
+        <span class="cm-fechas">{{ v.fechas }}</span>
+        <span class="cm-precio">{{ v.precio }}€</span>
+        <a href="{{ v.link }}" class="btn btn-coral cm-boton" target="_blank" rel="noopener sponsored">Ver vuelo<span class="solo-lectores"> a {{ v.destino }} desde {{ ciudad.nombre }} (se abre en una pestaña nueva)</span></a>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+
+    <p class="of-sujeto">Precios y fechas vistos en la promoción de Cyber Monday de Ryanair (finales de noviembre de 2026). El vuelo se reserva en la web del proveedor; no pagas en La Maleta Lista. Enlaces de afiliado: si reservas, puedo recibir una comisión sin coste para ti.</p>
+
+    <p class="guia-cierre"><a href="/#chollos" class="btn btn-coral">Ver los chollos activos</a></p>
+  </div>
+</article>

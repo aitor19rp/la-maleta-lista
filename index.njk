@@ -71,6 +71,15 @@ bodyClass: home
     </div>
   </div>
 
+  <a href="/vuelos-ryanair-cyber-monday/" class="banner-destacado">
+    {% imagen "/img/cyber-monday-ryanair.webp", "", "(min-width: 1040px) 360px, (min-width: 720px) 50vw, 100vw", [400, 800], false %}
+    <span class="banner-destacado-cuerpo">
+      <span class="banner-destacado-etiqueta">📌 Fijado · Vuelos sueltos</span>
+      <span class="banner-destacado-titulo">Cyber Monday de Ryanair: chollos por ciudad de salida</span>
+      <span class="banner-destacado-sub">Madrid, Barcelona, Valencia, Sevilla, Málaga y Alicante, desde 27€</span>
+    </span>
+  </a>
+
   <div class="chollos-vacio" id="chollos-vacio"{% if ultima %} hidden{% endif %}>
     <p>Ahora mismo no hay chollos activos. Únete al canal de Telegram y te aviso en cuanto salga el siguiente.</p>
     {% set canalClase = 'btn btn-tg' %}{% set canalTexto = 'Únete al canal y no te pierdas ningún chollo' %}{% set canalTg = site.telegramInvitacion.portada %}{% include 'boton-telegram.njk' %}
