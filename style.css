@@ -240,6 +240,7 @@ html { scroll-behavior: smooth; }
 .of-info > div { max-width: 65ch; background: var(--papel); border-radius: 16px; padding: 16px 18px; }
 .of-info p { margin: 0 0 10px; }
 .of-info p:last-child { margin-bottom: 0; }
+.of-info img { display: block; max-width: 100%; height: auto; margin: 4px 0 12px; border: 1px solid var(--linea-fuerte); border-radius: 10px; }
 
 .of-pasos-intro { margin: 0 0 14px; max-width: 60ch; }
 .of-pasos { margin: 0 0 16px; padding: 0; list-style: none; counter-reset: paso; display: grid; gap: 10px; }
