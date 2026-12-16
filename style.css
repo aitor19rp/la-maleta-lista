@@ -29,6 +29,30 @@ body {
   line-height: 1.6;
 }
 
+.barra-triplanazo {
+  position: sticky; top: 0; z-index: 25;
+  display: flex; flex-wrap: nowrap; align-items: center; gap: 6px 10px;
+  padding: 6px 34px 6px 12px;
+  background: var(--azul-vuelo); color: var(--blanco);
+}
+.barra-triplanazo[hidden] { display: none; }
+.barra-triplanazo p { margin: 0; flex: 1 1 auto; font-size: 13px; line-height: 1.2; min-width: 0; }
+.barra-triplanazo a { flex: none; padding: 5px 11px; border: 1.5px solid var(--blanco); border-radius: 999px; color: var(--blanco); font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.barra-triplanazo a:hover { background: var(--blanco); color: var(--azul-vuelo); }
+.barra-triplanazo button {
+  position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+  width: 26px; height: 26px; padding: 0; border: 0; border-radius: 50%;
+  background: transparent; color: var(--blanco); font-size: 20px; line-height: 1; cursor: pointer;
+}
+.barra-triplanazo button:hover { background: rgba(255, 255, 255, .2); }
+.barra-triplanazo-corto { display: none; }
+@media (max-width: 400px) {
+  .barra-triplanazo p { font-size: 12px; }
+  .barra-triplanazo a { padding: 6px 10px; }
+  .barra-triplanazo-largo { display: none; }
+  .barra-triplanazo-corto { display: inline; }
+}
+
 .site-header {
   padding: 24px 20px;
   text-align: center;
@@ -224,6 +248,16 @@ h2 {
 .of-fecha-precio { display: flex; flex-direction: column; align-items: flex-end; text-align: right; font-family: var(--font-titulares); font-weight: 700; font-size: 1.25rem; color: var(--azul-vuelo); }
 .of-fecha-precio em { font-family: var(--font-cuerpo); font-style: normal; font-size: 14px; font-weight: 600; color: var(--verde-profundo); }
 .of-sujeto { margin: 12px 0 0; font-size: 15px; color: var(--suave); }
+
+.of-galeria-triplanazo { margin: 16px -20px; padding: 0 20px 6px; }
+.of-galeria-triplanazo li { width: 240px; display: flex; flex-direction: column; gap: 8px; }
+.of-galeria-triplanazo picture, .of-galeria-triplanazo img { display: block; width: 240px; height: auto; border-radius: 12px; border: 1px solid rgba(27, 36, 48, .12); box-shadow: 0 2px 10px rgba(27, 36, 48, .1); }
+.of-galeria-triplanazo .of-sujeto { margin: 0; font-size: 13px; }
+
+.of-barra-anuncio { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0; padding: 12px 16px; border: 1px solid #bcd9d2; border-radius: 14px; background: var(--menta); }
+.of-barra-anuncio p { margin: 0; flex: 1 1 220px; font-size: 14px; color: var(--verde-texto); }
+.of-barra-anuncio strong { color: var(--verde-profundo); }
+.of-barra-anuncio .btn { flex: none; padding: 8px 16px; min-height: 36px; font-size: 14px; border-color: var(--verde-brujula); color: var(--verde-profundo); }
 .of-finalizada { margin: 16px 0 0; padding: 12px 14px; border-radius: 12px; background: #fdecea; color: #7a1f16; font-size: 15px; }
 .of-finalizada a { color: inherit; text-decoration: underline; }
 .chollos-vacio[hidden], .of-finalizada[hidden], .of [hidden] { display: none !important; }

@@ -157,19 +157,6 @@ eleventyComputed:
     </section>
     {% endif %}
 
-    {% if hotelBase and ("dr-" in hotelBase) %}
-    <section class="of-buscar" aria-labelledby="of-buscar" id="buscar-fechas" data-base="{{ hotelBase }}">
-      <h2 id="of-buscar">{% if link_hotel %}¿Otra fecha para el hotel?{% else %}¿Otra fecha distinta?{% endif %}</h2>
-      <p class="of-pasos-intro">Elige tus noches y mira el precio.</p>
-      <div class="of-buscar-campos">
-        <label for="bf-entrada">Entrada<input type="date" id="bf-entrada"></label>
-        <label for="bf-salida">Salida<input type="date" id="bf-salida"></label>
-      </div>
-      <a class="btn btn-coral" id="bf-ir" href="{{ hotelBase }}" target="_blank" rel="noopener sponsored">Ver precio en Trivago<span class="solo-lectores"> (se abre en una pestaña nueva)</span></a>
-      <p class="of-sujeto" id="bf-aviso" role="status" hidden></p>
-    </section>
-    {% endif %}
-
     {% if not esHotel %}
     <section aria-labelledby="of-otras">
       <h2 id="of-otras">¿Otras fechas u otro origen?</h2>
@@ -177,16 +164,6 @@ eleventyComputed:
       <button type="button" class="btn btn-borde" id="widget-abrir" aria-expanded="false" aria-controls="widget-vuelos">Abrir el buscador de vuelos</button>
       <div class="of-widget" id="widget-vuelos" hidden></div>
       <p class="of-afiliado">Carga el buscador de Skyscanner, con sus propias cookies.</p>
-    </section>
-    {% endif %}
-
-    {% if link_hotel %}
-    <section aria-labelledby="of-otros-hoteles">
-      <h2 id="of-otros-hoteles">¿Otro hotel u otras noches?</h2>
-      <p class="of-pasos-intro">Compara el precio de un mismo hotel en Booking y otras webs con Trivago.</p>
-      <button type="button" class="btn btn-borde" id="widget-hoteles-abrir" aria-expanded="false" aria-controls="widget-hoteles">Abrir el buscador de hoteles</button>
-      <div class="of-widget of-widget-hoteles" id="widget-hoteles" hidden></div>
-      <p class="of-afiliado">Carga el buscador de Trivago, con sus propias cookies.</p>
     </section>
     {% endif %}
 
@@ -339,43 +316,6 @@ eleventyComputed:
     window.addEventListener('resize', estadoTira);
     estadoTira();
   }
-  var buscar = document.getElementById('buscar-fechas');
-  if (buscar) {
-    var base = buscar.dataset.base;
-    var ent = document.getElementById('bf-entrada');
-    var sal = document.getElementById('bf-salida');
-    var ir = document.getElementById('bf-ir');
-    var aviso = document.getElementById('bf-aviso');
-    var f = /dr-(\d{4})(\d{2})(\d{2})-(\d{4})(\d{2})(\d{2})/.exec(base);
-    var hoy = new Date();
-    var iso = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
-    ent.min = iso(hoy);
-    if (f) { ent.value = f[1] + '-' + f[2] + '-' + f[3]; sal.value = f[4] + '-' + f[5] + '-' + f[6]; }
-    var actualizar = function () {
-      var ok = ent.value && sal.value && sal.value > ent.value;
-      if (ent.value) {
-        var d = new Date(ent.value + 'T12:00:00');
-        d.setDate(d.getDate() + 1);
-        sal.min = iso(d);
-      }
-      ir.setAttribute('aria-disabled', ok ? 'false' : 'true');
-      ir.classList.toggle('desactivado', !ok);
-      aviso.hidden = ok;
-      aviso.textContent = ok ? '' : 'Elige una fecha de salida posterior a la de entrada.';
-      if (ok) ir.href = base.replace(/dr-\d{8}-\d{8}/, 'dr-' + ent.value.replace(/-/g, '') + '-' + sal.value.replace(/-/g, ''));
-    };
-    ent.addEventListener('change', function () {
-      if (ent.value && (!sal.value || sal.value <= ent.value)) {
-        var d = new Date(ent.value + 'T12:00:00');
-        d.setDate(d.getDate() + 1);
-        sal.value = iso(d);
-      }
-      actualizar();
-    });
-    sal.addEventListener('change', actualizar);
-    ir.addEventListener('click', function (e) { if (ir.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
-    actualizar();
-  }
   var filtro = document.getElementById('of-filtro');
   if (filtro) {
     var chips = filtro.querySelectorAll('.of-chip');
@@ -419,37 +359,6 @@ eleventyComputed:
       contenedor.hidden = !visible;
       abrir.setAttribute('aria-expanded', visible ? 'true' : 'false');
       abrir.textContent = visible ? 'Cerrar el buscador' : 'Abrir el buscador de vuelos';
-    });
-  }
-  var abrirH = document.getElementById('widget-hoteles-abrir');
-  var cajaH = document.getElementById('widget-hoteles');
-  if (abrirH && cajaH) {
-    abrirH.addEventListener('click', function () {
-      if (!cajaH.hasChildNodes()) {
-        var f = document.createElement('iframe');
-        f.src = 'https://ti.tradetracker.net/?c=14416&m=2432403&a=478638&r={{ page.fileSlug }}-hoteles&t=custom';
-        f.title = 'Buscador de hoteles de Trivago';
-        f.width = '300';
-        f.height = '450';
-        f.loading = 'lazy';
-        f.setAttribute('scrolling', 'no');
-        cajaH.appendChild(f);
-        var aviso = document.createElement('p');
-        aviso.className = 'of-sujeto';
-        aviso.appendChild(document.createTextNode('¿No se ve? '));
-        var enl = document.createElement('a');
-        enl.href = f.src;
-        enl.target = '_blank';
-        enl.rel = 'noopener sponsored';
-        enl.textContent = 'Ábrelo en otra pestaña';
-        aviso.appendChild(enl);
-        aviso.appendChild(document.createTextNode('.'));
-        cajaH.appendChild(aviso);
-      }
-      var visibleH = cajaH.hidden;
-      cajaH.hidden = !visibleH;
-      abrirH.setAttribute('aria-expanded', visibleH ? 'true' : 'false');
-      abrirH.textContent = visibleH ? 'Cerrar el buscador' : 'Abrir el buscador de hoteles';
     });
   }
   var btn = document.getElementById('compartir');
