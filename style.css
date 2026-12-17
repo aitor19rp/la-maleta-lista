@@ -189,6 +189,14 @@ h2 {
 .of-meses li { padding: 8px 0; text-align: center; border-radius: 999px; color: var(--suave); font-size: 15px; }
 .of-meses li.activo { background: var(--azul-vuelo); color: var(--blanco); font-weight: 600; }
 
+.of-resumen { margin: 16px 0 0; padding: 14px 16px; background: var(--papel); border-radius: 16px; }
+.of-resumen ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.of-resumen li { display: flex; align-items: baseline; gap: 10px; font-size: 15px; color: var(--tinta-noche); }
+.of-resumen-emoji { flex: none; font-size: 18px; line-height: 1; }
+@media (min-width: 560px) {
+  .of-resumen ul { grid-template-columns: repeat(2, 1fr); }
+}
+
 .of-galeria-caja { position: relative; }
 .of-gal-flecha { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; margin-top: -8px; border: 0; border-radius: 50%; background: var(--blanco); color: var(--azul-vuelo); font-size: 28px; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(27, 36, 48, .3); z-index: 2; }
 .of-gal-flecha[hidden] { display: none; }

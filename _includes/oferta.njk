@@ -83,6 +83,16 @@ eleventyComputed:
     </section>
     {% endif %}
 
+    {% if resumen and resumen.length %}
+    <section class="of-resumen" aria-label="Resumen rápido">
+      <ul>
+        {% for r in resumen %}
+        <li><span class="of-resumen-emoji" aria-hidden="true">{{ r.emoji }}</span><span>{{ r.texto }}</span></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
     <p class="of-finalizada" id="of-finalizada" role="status" hidden><strong>Esta oferta ya ha finalizado.</strong> Las fechas han pasado. Mira los chollos activos en la <a href="/">portada</a> o únete a Telegram para el próximo.</p>
 
     <section aria-labelledby="of-fechas">
