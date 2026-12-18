@@ -11,7 +11,7 @@ nombre_hotel: "Bohem Art Hotel"
 tipo: "vuelo"
 galeria: ["/img/budapest-puente-cadenas.jpg", "/img/budapest-basilica-cupula.jpg"]
 etiquetas: ["Vuelo directo", "2 noches", "Valoración del hotel 9,2/10 (9,9k opiniones)", "A 1,3 km del centro"]
-consejo_reserva: "Sin cancelación gratuita confirmada: reservando antes del 12 de febrero baja a 152€/persona."
+consejo_reserva: "Comprueba el precio final y las condiciones de cancelación antes de reservar."
 resumen:
   - emoji: "📅"
     texto: "13-15 febrero (sábado a lunes), San Valentín"
@@ -61,7 +61,7 @@ Un fin de semana largo en Budapest para San Valentín, con vuelo directo desde B
 
 Desde Barcelona sale por unos 139,50€ por persona: 61€ el vuelo directo con Ryanair más 78,50€ de hotel. Comprobado el 18 de diciembre de 2026 para el 13-15 de febrero de 2027.
 
-**El hotel** es el Bohem Art Hotel, un 4 estrellas con 9,2 sobre 10 en Trivago (unas 9.900 opiniones), a 1,3 km del centro según Trivago. Sin cancelación gratuita confirmada, aunque reservando antes del 12 de febrero el precio baja a 152€/persona.
+**El hotel** es el Bohem Art Hotel, un 4 estrellas con 9,2 sobre 10 en Trivago (unas 9.900 opiniones), a 1,3 km del centro según Trivago. Comprueba el precio final y las condiciones de cancelación antes de reservar.
 
 Ojo con las fechas: es de sábado a lunes, no un fin de semana completo.
 
