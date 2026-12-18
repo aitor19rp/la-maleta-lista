@@ -32,11 +32,20 @@ function construirMensaje(oferta, slug, base = BASE_WEB, canal = 'telegram') {
 
   // En vuelos, `salida` es la ciudad de origen y no se pone en el post; en hoteles es el nombre del hotel.
   let opciones = oferta.opciones || [];
+  const totalOpciones = opciones.length;
   // Sin la ciudad, varias salidas con las mismas fechas serían líneas idénticas, y listar todas las fechas alarga el post:
   // en vuelos se deja solo la opción más barata (el resto está en la web).
   if (oferta.tipo !== 'hotel' && opciones.length) {
     opciones = [masBarata(opciones) || opciones[0]];
   }
+
+  // Este aviso va antes de la fecha: en cuanto la gente ve una fecha concreta, deja de leer el resto.
+  if (!esHotel) {
+    const aviso = totalOpciones > 1
+      ? '🔎 Esta es la opción más barata — en la web tienes más fechas y orígenes para elegir'
+      : '🔎 En la web tienes más fechas y orígenes para buscar';
+    lineas.push(aviso, '');
+  } else if ((oferta.otras_fechas || []).length) lineas.push('🔎 En la web tienes más fechas para este hotel', '');
 
   for (const op of opciones) {
     const partes = [
@@ -53,9 +62,6 @@ function construirMensaje(oferta, slug, base = BASE_WEB, canal = 'telegram') {
   if (oferta.precio_verificado) {
     lineas.push('', `✅ Precio comprobado el ${escaparHtml(oferta.precio_verificado)}.`);
   }
-  // En la web los vuelos traen el buscador de Skyscanner (otras fechas y otros orígenes) y los hoteles, botones de otras fechas.
-  if (!esHotel) lineas.push('', '🔎 En la web tienes más fechas y orígenes para buscar');
-  else if ((oferta.otras_fechas || []).length) lineas.push('', '🔎 En la web tienes más fechas para este hotel');
   if (oferta.colaboracion_url) {
     lineas.push('', `📄 Guía gratis de ${escaparHtml(oferta.destino)}${oferta.colaboracion_nombre ? ` de ${escaparHtml(oferta.colaboracion_nombre)}` : ''}: ${escaparHtml(oferta.colaboracion_url)}`);
   }

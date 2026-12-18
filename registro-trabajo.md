@@ -2,6 +2,13 @@
 
 Aquí se apunta todo lo que se hace en cada sesión, con la fecha. Lo más reciente, arriba.
 
+## 2026-12-18 — Oferta Londres solo vuelo (Madrid-Londres, 35€, varias fechas feb) — PUBLICADA en web y Telegram
+- Chollo visto en Chollometro (36€, vuelos directos Madrid-Londres en febrero). Comprobado con nuestra cuenta de Skyscanner: coincide bien, 35-37€ ida y vuelta directo con Ryanair según la fecha (probadas 3 combinaciones: 17-23 feb, 9-18 feb y 22-27 feb, todas sobre 35-37€).
+- Nota: antes se había comprobado un chollo parecido de Mallorca (20€ Valencia-Palma) que al final el usuario decidió no publicar.
+- A petición del usuario, cambio en `telegram/mensaje.js` (afecta a todas las ofertas de vuelo, no solo a esta): cuando una oferta tiene más de una fecha/origen, el post de Telegram ahora dice "Esta es la opción más barata — en la web tienes más fechas y orígenes para elegir", y ese aviso va ANTES de la fecha y el precio (si va después, la gente deja de leer en cuanto ve una fecha concreta).
+- Fotos: reutilizadas 3 ya existentes en `img/londres-*` (hero con el Tower Bridge, autobús rojo, skyline nocturno), descartada `londres-navidad.jpg` por ser de temporada.
+- PUBLICADA: commit y push a main, verificada en vivo, enviada a Telegram.
+
 ## 2026-12-18 — Oferta Budapest San Valentín (Bohem Art Hotel, 13-15 feb) — PUBLICADA en web y Telegram
 - Oferta montada con los datos pegados por el usuario (Barcelona 139,50€/persona: vuelo 61€ + hotel 78,50€). Los otros orígenes solo venían con nombre, sin precio ("Alicante (madrugada), Málaga, Valencia, Madrid"); buscados en Skyscanner a petición del usuario y añadidos con precio real: Alicante 152,50€, Málaga 173,50€, Valencia 193,50€, Madrid 208,50€ (todos vuelo directo). Enlaces de Skyscanner y Trivago verificados con curl.
 - Fotos: las que ya había en `img/budapest-*.jpg` eran casi todas de mercadillos navideños; reutilizadas solo las 2 que no tenían decoración de Navidad (parlamento de noche, puente de las Cadenas) y descargada 1 nueva de Wikimedia Commons (CC BY-SA 3.0, pide atribución): `budapest-basilica-cupula.jpg` (interior de la cúpula de la basílica de San Esteban, Carlos Delgado, imagen destacada de Commons).
