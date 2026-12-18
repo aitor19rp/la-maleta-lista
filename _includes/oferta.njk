@@ -89,6 +89,9 @@ eleventyComputed:
         {% for r in resumen %}
         <li><span class="of-resumen-emoji" aria-hidden="true">{{ r.emoji }}</span><span>{{ r.texto }}</span></li>
         {% endfor %}
+        {% if afiliados.triplanazoActivo %}
+        <li><span class="of-resumen-emoji" aria-hidden="true">🧭</span><span>¿Te agobia organizar el viaje? <a href="{{ afiliados.triplanazo | utmLink(destino or 'resumen') }}" target="_blank" rel="noopener">Organízalo gratis con Triplanazo</a><span class="solo-lectores"> (se abre en una pestaña nueva)</span></span></li>
+        {% endif %}
       </ul>
     </section>
     {% endif %}

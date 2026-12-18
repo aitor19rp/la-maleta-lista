@@ -2,13 +2,18 @@
 
 Aquí se apunta todo lo que se hace en cada sesión, con la fecha. Lo más reciente, arriba.
 
-## 2026-12-17 — Oferta Cracovia (Hotel Pollera, 17-19 marzo) — LOCAL
+## 2026-12-18 — Oferta Budapest San Valentín (Bohem Art Hotel, 13-15 feb) — PUBLICADA en web y Telegram
+- Oferta montada con los datos pegados por el usuario (Barcelona 139,50€/persona: vuelo 61€ + hotel 78,50€). Los otros orígenes solo venían con nombre, sin precio ("Alicante (madrugada), Málaga, Valencia, Madrid"); buscados en Skyscanner a petición del usuario y añadidos con precio real: Alicante 152,50€, Málaga 173,50€, Valencia 193,50€, Madrid 208,50€ (todos vuelo directo). Enlaces de Skyscanner y Trivago verificados con curl.
+- Fotos: las que ya había en `img/budapest-*.jpg` eran casi todas de mercadillos navideños; reutilizadas solo las 2 que no tenían decoración de Navidad (parlamento de noche, puente de las Cadenas) y descargada 1 nueva de Wikimedia Commons (CC BY-SA 3.0, pide atribución): `budapest-basilica-cupula.jpg` (interior de la cúpula de la basílica de San Esteban, Carlos Delgado, imagen destacada de Commons).
+- Bloque "resumen" (el mismo de Cracovia) añadido también aquí. A petición del usuario, la línea de Triplanazo dentro del resumen pasa a ser automática en `_includes/oferta.njk` (aparece sola en cualquier oferta con `resumen`, sin repetirla a mano) — texto final "¿Te agobia organizar el viaje? Organízalo gratis con Triplanazo".
+- PUBLICADA: commit y push a main, verificada en vivo, enviada a Telegram.
+
+## 2026-12-17 — Oferta Cracovia (Hotel Pollera, 17-19 marzo) — PUBLICADA en web y Telegram
 - Oferta montada con los datos pegados por el usuario: Barcelona 100€/persona (vuelo 33€ + hotel 67€), más Madrid 150€, Alicante 165€ y Málaga 178€. Enlaces de Skyscanner y Trivago (misma cuenta que el resto) verificados con curl.
 - A petición del usuario: quitado todo lo del desayuno (no incluido) de etiquetas, notas y texto; banner de Triplanazo cambiado a "Organízalo rápido y fácil" (el "gratis" ya lo dice el botón).
 - Nuevo bloque "resumen" opcional en `_includes/oferta.njk` (justo después de "Mes de salida"): lista con emojis, solo se muestra si la oferta trae el campo `resumen` en el frontmatter — probado solo en esta oferta, de momento.
 - Fotos: las 4 que ya había en `img/cracovia-*.jpg` eran todas de mercados navideños/nieve, no valen para una oferta de marzo. Descargadas 3 nuevas de Wikimedia Commons (CC BY-SA 4.0, piden atribución — mismo pendiente de créditos que el resto): `cracovia-plaza-primavera.jpg` (cabecera, plaza en julio, Maksym Kozlenko), `cracovia-florianska.jpg` (calle Floriańska en mayo, Jakub Hałun), `cracovia-wawel-rio.jpg` (Wawel desde el Vístula en septiembre, Kgbo). Las 4 fotos navideñas se quedan en `img/` sin usar (sirven para otra oferta de Cracovia en invierno).
 - Nueva regla fija: a partir de ahora, enseñar siempre la web en local + el texto de Telegram antes de publicar.
-- Pendiente: publicar en web y enviar a Telegram (esperando confirmación del usuario).
 
 ## 2026-12-14 — Oferta Roma 9-11 enero (Best Western Globus) — PUBLICADA en web y Telegram
 
