@@ -71,6 +71,15 @@ bodyClass: home
     </div>
   </div>
 
+  <a href="/hoteles-nieve/" class="banner-destacado">
+    {% imagen "/img/nieve-formigal.jpg", "", "(min-width: 1040px) 360px, (min-width: 720px) 50vw, 100vw", [400, 800], false %}
+    <span class="banner-destacado-cuerpo">
+      <span class="banner-destacado-etiqueta">📌 Fijado · Hoteles de nieve</span>
+      <span class="banner-destacado-titulo">Hoteles de esquí en el Pirineo, Andorra y Sierra Nevada</span>
+      <span class="banner-destacado-sub">11-12 de enero, desde 39€ por persona</span>
+    </span>
+  </a>
+
   <div class="chollos-vacio" id="chollos-vacio"{% if ultima %} hidden{% endif %}>
     <p>Ahora mismo no hay chollos activos. Únete al canal de Telegram y te aviso en cuanto salga el siguiente.</p>
     {% set canalClase = 'btn btn-tg' %}{% set canalTexto = 'Únete al canal y no te pierdas ningún chollo' %}{% set canalTg = site.telegramInvitacion.portada %}{% include 'boton-telegram.njk' %}

@@ -1,0 +1,67 @@
+[
+  {
+    "zona": "Pirineo aragonés",
+    "id": "199561",
+    "slug": "canfranc-anayet",
+    "nombre": "Hotel & Spa Real Villa Anayet",
+    "lugar": "Canfranc (Huesca)",
+    "est": 4,
+    "nota": "8,4",
+    "noche": 77,
+    "extra": "Spa en el hotel",
+    "persona": 39,
+    "link": "https://tc.tradetracker.net/?c=14416&m=12&a=478638&r=nieve-canfranc-anayet&u=%2Fes%2Flm%3Fsearch%3D100-199561%3Bdr-20270111-20270112%3Bdrs-23%3Brc-1-2"
+  },
+  {
+    "zona": "Valle de Arán",
+    "id": "161170",
+    "slug": "vielha-parador",
+    "nombre": "Parador de Vielha",
+    "lugar": "Vielha (Lleida)",
+    "est": 4,
+    "nota": "8,5",
+    "noche": 102,
+    "extra": "A 13 km de Baqueira-Beret",
+    "persona": 51,
+    "link": "https://tc.tradetracker.net/?c=14416&m=12&a=478638&r=nieve-vielha-parador&u=%2Fes%2Flm%3Fsearch%3D100-161170%3Bdr-20270111-20270112%3Bdrs-23%3Brc-1-2"
+  },
+  {
+    "zona": "Andorra",
+    "id": "55196",
+    "slug": "andorra-delfos",
+    "nombre": "Sercotel Delfos Andorra",
+    "lugar": "Les Escaldes (Andorra)",
+    "est": 4,
+    "nota": "8,0",
+    "noche": 108,
+    "extra": "Desayuno incluido · guardaesquís",
+    "persona": 54,
+    "link": "https://tc.tradetracker.net/?c=14416&m=12&a=478638&r=nieve-andorra-delfos&u=%2Fes%2Flm%3Fsearch%3D100-55196%3Bdr-20270111-20270112%3Bdrs-23%3Brc-1-2"
+  },
+  {
+    "zona": "Pirineo aragonés",
+    "id": "387286",
+    "slug": "cerler-hg",
+    "nombre": "HG Cerler",
+    "lugar": "Benasque (Huesca)",
+    "est": 3,
+    "nota": "8,5",
+    "noche": 116,
+    "extra": "Desayuno incluido · spa",
+    "persona": 58,
+    "link": "https://tc.tradetracker.net/?c=14416&m=12&a=478638&r=nieve-cerler-hg&u=%2Fes%2Flm%3Fsearch%3D100-387286%3Bdr-20270111-20270112%3Bdrs-23%3Brc-1-2"
+  },
+  {
+    "zona": "Sierra Nevada",
+    "id": "686576",
+    "slug": "sierra-nevada-kenia",
+    "nombre": "Hotel Kenia Nevada",
+    "lugar": "Monachil (Granada)",
+    "est": 4,
+    "nota": "8,2",
+    "noche": 167,
+    "extra": "Vistas a la montaña",
+    "persona": 84,
+    "link": "https://tc.tradetracker.net/?c=14416&m=12&a=478638&r=nieve-sierra-nevada-kenia&u=%2Fes%2Flm%3Fsearch%3D100-686576%3Bdr-20270111-20270112%3Bdrs-23%3Brc-1-2"
+  }
+]

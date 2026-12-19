@@ -1,0 +1,45 @@
+---
+layout: layout.njk
+title: "Hoteles de nieve y esquí desde 39€ por persona | La Maleta Lista"
+descripcion: "Hoteles en estaciones de esquí del Pirineo, Andorra y Sierra Nevada con precio por persona comprobado para el 11-12 de enero: desde 39€ por persona."
+imagen_cabecera: "/img/nieve-formigal.jpg"
+bodyClass: pagina-oferta
+---
+<article class="of cm-pagina">
+  <header class="of-portada">
+    {% imagen "/img/nieve-formigal.jpg", "Formigal cubierto de nieve en invierno", "(min-width: 720px) 720px, 100vw", [640, 1280], true %}
+    <a href="/" class="of-btn-icono of-volver" aria-label="Volver al inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </a>
+    <a href="/" class="of-logo"><img src="/logo/horizontal-blanco.png" alt="La Maleta Lista, inicio" width="131" height="26"></a>
+    <div class="of-titulo">
+      <span class="badge-oferta badge-oferta-of">Hoteles de nieve</span>
+      <h1>Hoteles de nieve y esquí</h1>
+      <p>Pirineo, Andorra y Sierra Nevada, desde 39€ por persona</p>
+    </div>
+  </header>
+
+  <div class="of-cuerpo cm-cuerpo">
+    <p class="of-publicado">Precios vistos el 19 de diciembre de 2026</p>
+
+    <p class="guia-intro">Hoteles en estaciones de esquí con la mejor relación entre precio y valoración, todos con nota de 8,0 o más en trivago. Precios para <strong>1 noche, del lunes 11 al martes 12 de enero de 2027</strong>, en temporada de nieve y entre semana, que es cuando salen más baratos. El precio de la noche es por habitación doble, y a la derecha tienes lo que sale por persona.</p>
+
+    <ul class="cm-lista">
+      {% for h in hotelesNieve %}
+      <li class="cm-item">
+        <span class="cm-destino">{{ h.nombre }}<small class="nv-sub">{{ h.lugar }} · {{ h.est }}★ · {{ h.nota }}/10 · {{ h.extra }}</small></span>
+        <span class="cm-fechas">11-12 enero · {{ h.noche }}€ la noche</span>
+        <span class="cm-precio">{{ h.persona }}€ <small>/persona</small></span>
+        <a href="{{ h.link }}" class="btn btn-coral cm-boton" target="_blank" rel="noopener sponsored">Ver precio<span class="solo-lectores"> de {{ h.nombre }} (se abre en una pestaña nueva)</span></a>
+      </li>
+      {% endfor %}
+    </ul>
+
+    <h2>Cómo cambiar las fechas</h2>
+    <p>Los precios de las estaciones de esquí suben mucho los fines de semana y en los puentes. Al pulsar «Ver precio» llegas a trivago con estas fechas ya puestas: cámbialas en la propia página si te va mejor otro día y comprueba el precio final antes de reservar.</p>
+
+    <p class="of-sujeto">Los precios son los más bajos que mostraba trivago el 19 de diciembre de 2026 para 2 adultos y 1 habitación, sin iniciar sesión, y pueden cambiar en cualquier momento. La reserva se hace en la web que elijas en trivago; no pagas en La Maleta Lista. Enlaces de afiliado: si reservas, puedo recibir una comisión sin coste para ti.</p>
+
+    <p class="guia-cierre"><a href="/#chollos" class="btn btn-coral">Ver los chollos activos</a></p>
+  </div>
+</article>
