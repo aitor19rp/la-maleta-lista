@@ -2,7 +2,6 @@
 date: 2026-12-19
 destino: "Roma"
 emoji: "🏛️"
-badge: "Entre semana"
 subtitulo: "Vuelo directo + 2 noches de hotel junto a Termini, desde 106€/persona"
 imagen_cabecera: "/img/roma-coliseo-foro.jpg"
 proveedor: "Skyscanner"
