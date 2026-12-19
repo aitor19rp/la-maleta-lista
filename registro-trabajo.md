@@ -294,3 +294,12 @@ A partir de 3 capturas pegadas (Trivago del hostal, Skyscanner del vuelo, texto 
 - 2026-12-17: conectado el aviso privado de Telegram (chat 'A++') y enviado el resumen de hoy.
 - 2026-12-17: tarea 'chollos-diarios': enlaces sin referido, precio por persona y capturas con Chrome enviadas a Telegram privado. Captura de prueba OK. Relanzada.
 - 2026-12-17: tarea 'chollos-diarios': sin destinos en Espana y un mensaje de Telegram por oferta con fotos (probado sin enviar). Relanzada.
+
+## 2026-12-19 — Página "Hoteles de nieve y esquí" (SOLO LOCAL, sin publicar)
+- Referencia: página de Viajeros Piratas (hoteles-montana-nieve). Sus precios eran de dic/ene pero sus enlaces apuntaban a feb (SOMMOS Benasque 257-310 € en feb vs "84 €" anunciado), así que no se copiaron precios ni fechas; solo la idea y los nombres de hoteles.
+- Fechas elegidas: lunes 11 - martes 12 enero 2027 (temporada de esquí, entre semana). Precios mirados en trivago el 19-dic, 2 adultos, sin iniciar sesión.
+- 5 hoteles ≥8,0: Real Villa Anayet (Canfranc) 77 €, Parador de Vielha 102 €, Sercotel Delfos (Andorra) 108 €, HG Cerler 116 €, Kenia Nevada 167 € por noche en doble (39/51/54/58/84 €/persona). Enlaces TradeTracker c=14416 a=478638, redirigen bien.
+- Descartados: Madrid (su enlace daba "Ningún resultado"), Grazalema, SOMMOS Benasque (precio no fiable), hoteles <8,0.
+- Archivos: hoteles-nieve.njk, _data/hotelesNieve.json, img/nieve-formigal.jpg (Wikimedia, dominio público), banner en index.njk y CSS (.banner-destacado/.cm-* restaurados + .nv-sub). 40 tests OK. Pendiente: aprobar, subir y Telegram.
+
+- 2026-12-19 PUBLICADA la página Hoteles de nieve (commit 58b0566) y enviada a Telegram con texto manual. Comprobada en vivo en la-maleta-lista.pages.dev (página, imagen, banner, 5 enlaces de afiliado); lamaletalista.site no respondía desde aquí (probable bloqueo LaLiga/Cloudflare, ver memoria).
