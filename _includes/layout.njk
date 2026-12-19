@@ -46,6 +46,7 @@
   </script>
   {% endif %}
 
+  {% if site.popupCanalActivo %}
   <div class="popup-tg" id="popup-tg" role="dialog" aria-modal="true" aria-labelledby="popup-tg-titulo" hidden>
     <div class="popup-tg-caja">
       <button type="button" class="popup-tg-cerrar" id="popup-tg-cerrar" aria-label="Cerrar">&times;</button>
@@ -99,6 +100,7 @@
     }, 1000);
   })();
   </script>
+  {% endif %}
 
   <header class="site-header">
     <a href="/" class="logo-link">
