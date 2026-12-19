@@ -2,6 +2,11 @@
 
 Aquí se apunta todo lo que se hace en cada sesión, con la fecha. Lo más reciente, arriba.
 
+## 2026-12-19 — Oferta Roma Sweet Home (3-5 feb) y popup del canal en pausa — PUBLICADO
+- Oferta Roma Sweet Home a partir del texto del informe de chollos del día (Valencia 106€ = vuelo 36€ + hotel 70€; Málaga 114€, Bilbao 120€, Barcelona 126€, Alicante 131€, Madrid 132€, Sevilla 135€). Hotel 2★, 7,9 (1,7k opiniones, por debajo del 8,0), 140€ las 2 noches (CHECK24 en Trivago, confirmado hoy); sin desayuno ni cancelación comprobados. Badge "Entre semana" (miércoles a viernes). Enlaces rehechos con nuestras cuentas de Skyscanner y TradeTracker (los del texto eran sin afiliado) y verificados con curl. Fotos de Roma ya existentes. Caduca 3 feb 2027. Commit bfc2703, verificada en vivo y enviada a Telegram.
+- A petición del usuario, retirado todo lo de Cyber Monday Ryanair: página `vuelos-ryanair-cyber-monday.njk`, datos `_data/cyberMondayVuelos.json`, imagen `img/cyber-monday-ryanair.webp`, banner fijado de la portada (`index.njk`) y su CSS (`.banner-destacado`, `.cm-*`). La URL antigua ahora da 404. Se deja sin tocar `img/cyber-monday-ryanair-9x16.jpg` (nunca se usó, sin subir a git). Recuperable con git.
+- A petición del usuario, popup "No te pierdas el próximo chollo" en PAUSA: nuevo interruptor `popupCanalActivo: false` en `_data/site.js`, que envuelve el popup en `_includes/layout.njk` (commit 24cdd9b). Para reactivarlo: ponerlo en `true`. El banner de Telegram y los avisos de cookies siguen igual.
+
 ## 2026-12-18 — Oferta Londres solo vuelo (Madrid-Londres, 35€, varias fechas feb) — PUBLICADA en web y Telegram
 - Chollo visto en Chollometro (36€, vuelos directos Madrid-Londres en febrero). Comprobado con nuestra cuenta de Skyscanner: coincide bien, 35-37€ ida y vuelta directo con Ryanair según la fecha (probadas 3 combinaciones: 17-23 feb, 9-18 feb y 22-27 feb, todas sobre 35-37€).
 - Nota: antes se había comprobado un chollo parecido de Mallorca (20€ Valencia-Palma) que al final el usuario decidió no publicar.
