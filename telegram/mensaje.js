@@ -66,8 +66,7 @@ function construirMensaje(oferta, slug, base = BASE_WEB, canal = 'telegram') {
     lineas.push('', `📄 Guía gratis de ${escaparHtml(oferta.destino)}${oferta.colaboracion_nombre ? ` de ${escaparHtml(oferta.colaboracion_nombre)}` : ''}: ${escaparHtml(oferta.colaboracion_url)}`);
   }
   if (afiliados.triplanazoActivo) {
-    const enlaceTriplanazo = `${afiliados.triplanazo}?utm_source=${canal}&utm_medium=social&utm_content=${encodeURIComponent(slug)}`;
-    lineas.push('', `😮‍💨 ¿Te agobia organizar el viaje? Organízalo fácil y gratis con Triplanazo: ${escaparHtml(enlaceTriplanazo)}`);
+    lineas.push('', `😮‍💨 ¿Te agobia organizar el viaje? Organízalo fácil y gratis con Triplanazo: triplanazo.com`);
   }
   lineas.push('', '🧳 ¡Corre, que estos precios vuelan! 🛫', '', `👉 Ver la oferta: ${escaparHtml(urlOferta(slug, base, canal))}`);
 
