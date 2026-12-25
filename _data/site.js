@@ -8,7 +8,7 @@ module.exports = {
   },
   telegram: "https://t.me/lamaletalista",
   // Popup "No te pierdas el próximo chollo". En pausa desde 2026-12-19: pon true para reactivarlo.
-  popupCanalActivo: false,
+  popupCanalActivo: true,
   // Enlaces de invitación por sitio, para saber desde dónde se une la gente (Telegram > estadísticas del canal).
   telegramInvitacion: {
     portada: "https://t.me/+uPlgMZ_CyQliMmY0",
