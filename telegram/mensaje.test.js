@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { construirMensaje, urlOferta, urlFoto, escaparHtml } = require('./mensaje.js');
+const { construirMensaje, construirAviso, diasHastaCaducar, urlOferta, urlFoto, escaparHtml } = require('./mensaje.js');
 
 const oferta = {
   destino: 'Roma',
@@ -107,4 +107,36 @@ test('avisa de que en la web hay más fechas y orígenes (vuelos) o más fechas 
 test('el post no menciona YouTube ni vídeo', () => {
   assert.doesNotMatch(construirMensaje(oferta, 'roma'), /youtube/i);
   assert.doesNotMatch(construirMensaje(oferta, 'roma'), /🎬/);
+});
+
+test('diasHastaCaducar cuenta días de calendario y rechaza fechas no válidas', () => {
+  const hoy = new Date(2027, 0, 14, 22, 30); // 14 de enero de 2027, de noche
+  assert.strictEqual(diasHastaCaducar('2027-01-14', hoy), 0);
+  assert.strictEqual(diasHastaCaducar('2027-01-16', hoy), 2);
+  assert.strictEqual(diasHastaCaducar('2027-01-13', hoy), -1);
+  assert.strictEqual(diasHastaCaducar('2027-02-31', hoy), null);
+  assert.strictEqual(diasHastaCaducar(undefined, hoy), null);
+  assert.strictEqual(diasHastaCaducar('16/01/2027', hoy), null);
+});
+
+test('el aviso solo sale si la oferta caduca en 0-2 días y dice la fecha real', () => {
+  const hoy = new Date(2027, 0, 14, 9, 0);
+  const conFecha = (caduca) => ({ ...oferta, caduca });
+  assert.strictEqual(construirAviso(conFecha('2027-01-20'), 'roma', { hoy }), null); // faltan 6 días
+  assert.strictEqual(construirAviso(conFecha('2027-01-10'), 'roma', { hoy }), null); // ya caducó
+  assert.strictEqual(construirAviso(oferta, 'roma', { hoy }), null);                // sin fecha
+  assert.match(construirAviso(conFecha('2027-01-14'), 'roma', { hoy }), /¡HOY ES EL ÚLTIMO DÍA!/);
+  assert.match(construirAviso(conFecha('2027-01-15'), 'roma', { hoy }), /¡SE ACABA MAÑANA!/);
+  const dos = construirAviso(conFecha('2027-01-16'), 'roma', { hoy });
+  assert.match(dos, /¡QUEDAN 2 DÍAS!/);
+  assert.match(dos, /⌛ Esta oferta se acaba el 16 de enero/);
+  assert.match(dos, /Precio comprobado el 9 de septiembre de 2026/);
+  assert.match(dos, /utm_campaign=roma/);
+  assert.doesNotMatch(dos, /CHOLLAZO/);
+});
+
+test('el post normal no cambia: sin aviso sigue con CHOLLAZO y sin línea de caducidad', () => {
+  const texto = construirMensaje({ ...oferta, caduca: '2027-01-16' }, 'roma');
+  assert.match(texto, /CHOLLAZO/);
+  assert.doesNotMatch(texto, /se acaba el/);
 });
